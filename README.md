@@ -1,11 +1,4 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=600&height=80&lines=🐍+SNAKE+WATER+GUN+🔫;Classic+Indian+Game!;Python+Powered+⚡" alt="Typing SVG" />
-
-<br/>
-
-[
-
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ](https://python.org)
